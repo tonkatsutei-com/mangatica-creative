@@ -1,0 +1,513 @@
+# Copyright (C) Mangatica
+msgid ""
+msgstr ""
+"Project-Id-Version: Mangatica Creative 0.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: mangatica-creative\n"
+
+msgid "1 回の補充で提案する件数"
+msgstr ""
+
+msgid "AI 漫画家"
+msgstr ""
+
+msgid "AI 漫画家プロフィールを保存"
+msgstr ""
+
+msgid "AI 漫画家プロフィールを保存しました。"
+msgstr ""
+
+msgid "AI漫画家"
+msgstr ""
+
+msgid "Creative のセクション"
+msgstr ""
+
+msgid "Creative のデータがある作品だけに適用されます（既存の作品には影響しません）。"
+msgstr ""
+
+msgid "Creative のライセンスが有効ではありません（期限切れまたは未認証）。"
+msgstr ""
+
+msgid "Creative の長編設計・継続性・AI 漫画家・ネタ帳・記憶検索を管理します。AI 工程の利用には Creative のライセンスキーが必要です。"
+msgstr ""
+
+msgid "Creative は契約の期限日まで有効です（猶予期間はありません）。ライセンスが無効になっても、保存済みのデータは保持されます。"
+msgstr ""
+
+msgid "Mangatica Creative"
+msgstr ""
+
+msgid "あり"
+msgstr ""
+
+msgid "この作品のエピソードはありません。"
+msgstr ""
+
+msgid "この操作を行う権限がありません。"
+msgstr ""
+
+msgid "この画面を表示する権限がありません。"
+msgstr ""
+
+msgid "なし"
+msgstr ""
+
+msgid "エピソード"
+msgstr ""
+
+msgid "タイトル"
+msgstr ""
+
+msgid "ネタ"
+msgstr ""
+
+msgid "ネタの自動補充（AI）"
+msgstr ""
+
+msgid "ネタの補充をキューへ登録しました。"
+msgstr ""
+
+msgid "ネタを候補へ戻しました。"
+msgstr ""
+
+msgid "ネタを却下しました。"
+msgstr ""
+
+msgid "ネタを補充する権限がありません。"
+msgstr ""
+
+msgid "ネタを補充（AI）"
+msgstr ""
+
+msgid "ネタ帳"
+msgstr ""
+
+msgid "プロフィール"
+msgstr ""
+
+msgid "プロンプトへ渡す内容"
+msgstr ""
+
+msgid "プロンプトへ渡す内容（確認用）"
+msgstr ""
+
+msgid "ペンネーム"
+msgstr ""
+
+msgid "ペンネーム・個性・制作傾向は、Creative の工程（ネタの補充・脚本の評価と修正提案）のプロンプトへ渡されます。"
+msgstr ""
+
+msgid "メモ"
+msgstr ""
+
+msgid "ライセンス"
+msgstr ""
+
+msgid "ライセンスの状態"
+msgstr ""
+
+msgid "ライセンスを再検証しました。"
+msgstr ""
+
+msgid "ライセンスキー"
+msgstr ""
+
+msgid "ライセンスキーの設定"
+msgstr ""
+
+msgid "ライセンスキーを保存して検証しました。"
+msgstr ""
+
+msgid "ライセンスキーを削除しました。"
+msgstr ""
+
+msgid "一致"
+msgstr ""
+
+msgid "一致する情報はありません。"
+msgstr ""
+
+msgid "世界のルール（1 行 1 項目）"
+msgstr ""
+
+msgid "世界観"
+msgstr ""
+
+msgid "世界観を保存"
+msgstr ""
+
+msgid "世界観を保存しました。"
+msgstr ""
+
+msgid "予定"
+msgstr ""
+
+msgid "人物"
+msgstr ""
+
+msgid "人物 A"
+msgstr ""
+
+msgid "人物 B"
+msgstr ""
+
+msgid "人物の成長"
+msgstr ""
+
+msgid "人物の成長はまだありません。"
+msgstr ""
+
+msgid "人物の成長を追加"
+msgstr ""
+
+msgid "人物の成長を追加しました。"
+msgstr ""
+
+msgid "人物名"
+msgstr ""
+
+msgid "人物関係"
+msgstr ""
+
+msgid "人物関係はまだありません。"
+msgstr ""
+
+msgid "人物関係を追加"
+msgstr ""
+
+msgid "人物関係を追加しました。"
+msgstr ""
+
+msgid "今すぐ再検証"
+msgstr ""
+
+msgid "件数"
+msgstr ""
+
+msgid "伏線"
+msgstr ""
+
+msgid "伏線と回収状態"
+msgstr ""
+
+msgid "伏線の内容"
+msgstr ""
+
+msgid "伏線の状態"
+msgstr ""
+
+msgid "伏線の状態を変更しました。"
+msgstr ""
+
+msgid "伏線はまだありません。"
+msgstr ""
+
+msgid "伏線を削除しました。"
+msgstr ""
+
+msgid "伏線を追加"
+msgstr ""
+
+msgid "伏線を追加しました。"
+msgstr ""
+
+msgid "作品"
+msgstr ""
+
+msgid "作品がありません。先に Mangatica Core で作品を登録してください。"
+msgstr ""
+
+msgid "保存"
+msgstr ""
+
+msgid "保存して検証"
+msgstr ""
+
+msgid "個性（作風・人物像）"
+msgstr ""
+
+msgid "候補のネタ"
+msgstr ""
+
+msgid "候補のネタはありません。"
+msgstr ""
+
+msgid "候補へ戻す"
+msgstr ""
+
+msgid "先に脚本を生成してください。"
+msgstr ""
+
+msgid "内容"
+msgstr ""
+
+msgid "再検証"
+msgstr ""
+
+msgid "出来事"
+msgstr ""
+
+msgid "制作傾向（1 行 1 項目）"
+msgstr ""
+
+msgid "削除"
+msgstr ""
+
+msgid "前話が完成するまで次の話の生成を止める"
+msgstr ""
+
+msgid "前話の順序ガード"
+msgstr ""
+
+msgid "前話の順序ガードを保存しました。"
+msgstr ""
+
+msgid "却下"
+msgstr ""
+
+msgid "却下したネタはありません。"
+msgstr ""
+
+msgid "却下したネタ（履歴）"
+msgstr ""
+
+msgid "回収する話"
+msgstr ""
+
+msgid "回収予定"
+msgstr ""
+
+msgid "回収済み"
+msgstr ""
+
+msgid "場所（1 行 1 項目）"
+msgstr ""
+
+msgid "変化"
+msgstr ""
+
+msgid "変化の内容"
+msgstr ""
+
+msgid "変更"
+msgstr ""
+
+msgid "対象の作品"
+msgstr ""
+
+msgid "対象の作品を選択してください。"
+msgstr ""
+
+msgid "将来予定"
+msgstr ""
+
+msgid "将来予定の内容"
+msgstr ""
+
+msgid "将来予定はまだありません。"
+msgstr ""
+
+msgid "将来予定を確定した出来事へ移しました。"
+msgstr ""
+
+msgid "将来予定を追加"
+msgstr ""
+
+msgid "将来予定を追加しました。"
+msgstr ""
+
+msgid "将来予定（未確定）"
+msgstr ""
+
+msgid "提案理由"
+msgstr ""
+
+msgid "操作"
+msgstr ""
+
+msgid "操作を完了できませんでした。入力内容を確認してください。"
+msgstr ""
+
+msgid "断念"
+msgstr ""
+
+msgid "最終エラー"
+msgstr ""
+
+msgid "最終確認（有効）"
+msgstr ""
+
+msgid "最終試行"
+msgstr ""
+
+msgid "有効"
+msgstr ""
+
+msgid "有効期限"
+msgstr ""
+
+msgid "期限を確認できません"
+msgstr ""
+
+msgid "期限切れ"
+msgstr ""
+
+msgid "未実施"
+msgstr ""
+
+msgid "未指定"
+msgstr ""
+
+msgid "未設定"
+msgstr ""
+
+msgid "検索"
+msgstr ""
+
+msgid "検索語（空白区切りで複数語）"
+msgstr ""
+
+msgid "概要"
+msgstr ""
+
+msgid "状態"
+msgstr ""
+
+msgid "確定"
+msgstr ""
+
+msgid "確定した出来事"
+msgstr ""
+
+msgid "確定した出来事はまだありません。"
+msgstr ""
+
+msgid "確定した出来事を追加"
+msgstr ""
+
+msgid "確定した出来事を追加しました。"
+msgstr ""
+
+msgid "確定へ移す"
+msgstr ""
+
+msgid "種類"
+msgstr ""
+
+msgid "空にして保存するとライセンスキーを削除します。ライセンスキーは販売サイトの契約情報に記載されています。"
+msgstr ""
+
+msgid "章"
+msgstr ""
+
+msgid "章のタイトル"
+msgstr ""
+
+msgid "章はまだありません。"
+msgstr ""
+
+msgid "章を削除しました。"
+msgstr ""
+
+msgid "章を追加"
+msgstr ""
+
+msgid "章を追加しました。"
+msgstr ""
+
+msgid "章（アーク）"
+msgstr ""
+
+msgid "第%d話"
+msgstr ""
+
+msgid "第%d話 %s"
+msgstr ""
+
+msgid "継続性"
+msgstr ""
+
+msgid "継続性（伏線・人物関係・成長・世界観）"
+msgstr ""
+
+msgid "脚本"
+msgstr ""
+
+msgid "脚本の評価は脚本・ネーム・設定・AI 漫画家・確定した出来事・未回収の伏線をもとに点数と修正案を返し、結果をエピソードへ保存します。"
+msgstr ""
+
+msgid "脚本の評価・修正提案"
+msgstr ""
+
+msgid "脚本の評価・修正提案をキューへ登録しました。"
+msgstr ""
+
+msgid "脚本を評価（AI）"
+msgstr ""
+
+msgid "製品"
+msgstr ""
+
+msgid "製品不一致（Creative 用のライセンスではありません）"
+msgstr ""
+
+msgid "要望（任意）"
+msgstr ""
+
+msgid "見出し"
+msgstr ""
+
+msgid "記憶"
+msgstr ""
+
+msgid "記憶・脚本"
+msgstr ""
+
+msgid "設定を保存しました。"
+msgstr ""
+
+msgid "設定・人物・AI 漫画家・既存のネタ・却下したネタ・確定した出来事・未回収の伏線を踏まえて提案します。提案は候補としてネタ帳へ追加されます。"
+msgstr ""
+
+msgid "設置"
+msgstr ""
+
+msgid "設置する話"
+msgstr ""
+
+msgid "設置済み"
+msgstr ""
+
+msgid "評価"
+msgstr ""
+
+msgid "話"
+msgstr ""
+
+msgid "話数未指定"
+msgstr ""
+
+msgid "話番号"
+msgstr ""
+
+msgid "話（カンマ区切りの話番号）"
+msgstr ""
+
+msgid "長編"
+msgstr ""
+
+msgid "長編の構成"
+msgstr ""
+
+msgid "長編の構成を編集する権限がありません。"
+msgstr ""
+
+msgid "関係"
+msgstr ""
+
+msgid "関連情報の検索（長期記憶）"
+msgstr ""
+

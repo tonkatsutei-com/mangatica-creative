@@ -1,0 +1,68 @@
+/**
+ * Creative 管理画面のスタイル。
+ */
+.mangatica-creative__desc {
+	max-width: 70em;
+}
+
+.mangatica-creative__tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: 16px 0 0;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.mangatica-creative__tab {
+	padding: 8px 14px;
+	border: 1px solid #c3c4c7;
+	border-bottom: none;
+	border-radius: 4px 4px 0 0;
+	background: #f6f7f7;
+	color: #1d2327;
+	text-decoration: none;
+}
+
+.mangatica-creative__tab.is-active {
+	background: #fff;
+	font-weight: 600;
+	border-color: #2271b1;
+	color: #2271b1;
+}
+
+.mangatica-creative__panels {
+	padding: 8px 0 24px;
+}
+
+.mangatica-creative__panel {
+	margin-top: 16px;
+}
+
+.mangatica-creative__works {
+	margin-top: 12px;
+	padding: 8px 12px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+}
+
+.mangatica-creative__work-list {
+	margin: 6px 0 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 12px;
+}
+
+.mangatica-creative__table {
+	margin: 8px 0 16px;
+}
+
+.mangatica-creative__form {
+	margin: 8px 0 20px;
+	padding: 12px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+}
+
+.mangatica-creative__danger {
+	color: #b32d2e;
+}
